@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","actualizado":"2026-12-18T12:58Z","fallos":[],"features":[]}
+{"type":"FeatureCollection","actualizado":"2027-01-01T07:21Z","fallos":[],"features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-5.4089,36.2456]},"properties":{"fecha":"2027-01-01T02:57Z","satelite":"VIIRS NOAA-21","confianza":"nominal","frp":0.8,"dia":false}}]}
